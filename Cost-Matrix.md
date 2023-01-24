@@ -8,7 +8,7 @@ A,C,G,T
 5,2,5,0
 ```
 
-The format tries to omit unnecessary characters from the matrix. The matrix above is equivalent to the one displayed below:
+The format tries to omit unnecessary characters from the matrix. The matrix above is equivalent to the one displayed below (but please note this one is not compatible):
 
 ```
   A,C,G,T
